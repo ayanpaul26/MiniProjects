@@ -1,0 +1,151 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+.myntrahome {
+  height: 45px;
+  width: 53px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  height: 80px;
+  background-color: rgba(255, 255, 255, 0.684);
+  align-items: center;
+  border-bottom: 1px solid black;
+  
+}
+.logo_container {
+  margin-left: 4%;
+}
+.action_bar {
+  margin-right: 4%;
+}
+.nav_bar {
+  display: flex;
+  min-width: 500px;
+  justify-content: space-between;
+}
+.nav_bar a {
+  font-size: 14px;
+  letter-spacing: 0.3px;
+  color: #282c3f;
+  font-weight: 700px;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 28px 0;
+  border-bottom:4px solid white;
+}
+.nav_bar a:hover{
+  border-bottom:5px solid red;
+  
+}
+.nav_bar a sup {
+  color: #ff3f6c;
+  font-size: 10px;
+}
+.search_bar {
+  height: 40px;
+  min-width: 400px;
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+}
+.search_icon {
+  box-sizing: content-box;
+  height: 20px;
+  padding: 10px;
+
+}
+.search_input {
+  color: #696e79;
+  background-color: #f5f5f6;
+  flex-grow: 1;
+  height: 40px;
+}
+.action_bar{
+   display: flex;
+  align-items: center;
+  min-width: 200px;
+  justify-content: space-between;
+
+}
+.action_container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+/* main body */
+.bannerimg{
+  /* height: 50vh;
+  width: 100vw; */
+  width: 100%;
+}
+.banner_container{
+  margin: 40px 0;
+}
+.category_heading{
+text-transform:uppercase;
+color: black;
+letter-spacing: .15em;
+font-size: 1.8em;
+margin: 50px 0 10px 30px;
+max-height: 5em;
+font-weight: 700;
+}
+.sale_item{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
+.category_items{
+  justify-content: space-evenly;
+ display: flex;
+  flex-wrap: wrap;
+}
+.category{
+  text-transform:uppercase;
+color: black;
+letter-spacing: .15em;
+font-size: 1.8em;
+margin: 50px 0 10px 30px;
+max-height: 5em;
+font-weight: 700;
+}
+.category_items{
+  justify-content: space-evenly;
+ display: flex;
+  flex-wrap: wrap;
+}
+.footer_container{
+padding: 30px 0 40 0;
+background-color: bisque;
+display: flex;
+justify-content: space-evenly;
+
+}
+.footer_col{
+  display: flex;
+  flex-direction: column;
+}
+.footer_col a {
+  text-decoration: none;
+  color: gray;
+  font-size: 15px;
+  padding-bottom: 5px;
+}
+.footer_col a:hover{
+  color: #ff3f6c;
+}
+.footer_col h3{
+  padding: 30px 0 30px 0;
+  font-size: 14px;
+  color: black;
+}
+.copyright{
+  display: flex;
+  color: #282c3f;
+  justify-content: center;
+  align-items: center;
+}
